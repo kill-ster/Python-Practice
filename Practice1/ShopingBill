@@ -1,0 +1,46 @@
+numOfProd = int(input("Enter Number Of product : "))
+
+grntotal = 0
+
+print(f"Number Of Product : {numOfProd}")
+
+
+for num in range(1,numOfProd+1):
+    print(f"Product {num}")
+
+    proName = input("Enter The Product Name :")
+    proQty = int(input("Enter the product Qunatity : "))
+    proPrice = int(input("Enter The Price Of the product: "))
+
+    total = proQty * proPrice 
+
+    grntotal += total
+
+    print(f"Product {proName} :  Rs {total}")
+
+    print(f"Grand Total Of all Product : Rs{grntotal}")
+
+
+gst = (grntotal*5)/100
+discount = 0
+
+if grntotal > 5000 :
+    print("You Get Discount of 20% ")
+    grntotal = grntotal + (grntotal*20)/100
+elif grntotal > 3000 :
+    print("You Got Discount of 10% ") 
+    grntotal = grntotal + (grntotal*10)/100   
+elif grntotal < 3000 :
+    print("You Got Discount of 5% ") 
+    grntotal = grntotal + (grntotal*5)/100   
+else : 
+    print("Enter Valid Value")
+
+totalBill = grntotal + gst
+
+print(f"Final Bill is : Rs {totalBill}")
+    
+
+
+
+
